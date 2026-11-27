@@ -1,0 +1,218 @@
+1:"$Sreact.fragment"
+2:"/maison-management-next/_next/static/chunks/1ua2kfq9s-me6.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/maison-management-next/_next/static/chunks/3ry0o1jm-nu3i.js"
+9:"/maison-management-next/_next/static/chunks/2kce-0p_5hqjo.js"
+a:I[20032,["$8","$9"],"default"]
+b:I[2971,["$8","$9"],"default"]
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:"$Sreact.suspense"
+1b:I[68027,[],"default",1]
+:HL["/maison-management-next/_next/static/chunks/0ruz9651h-rwu.css","style"]
+:HL["/maison-management-next/_next/static/chunks/0ke_lcetpewnh.css","style"]
+:HL["/maison-management-next/_next/static/media/fraunces_600-s.p.00o8rxlzhbj_q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/maison-management-next/_next/static/media/geist_variable-s.p.2hh2rqmrrgs5n.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L13","p":false,"v":null}}]]
+10:[["children",{"s":{"n":"slug","t":"c","k":"services","s":[]},"h":512,"d":{"r":"$L11","p":false,"v":"$5"},"c":"$Q12"}]]
+7:[["children",{"s":"en","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/maison-management-next/_next/static/chunks/0ruz9651h-rwu.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/maison-management-next/_next/static/chunks/0ke_lcetpewnh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"-WWF6q_variable I7L8AG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem('mm-theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}if(t==='dark')document.documentElement.classList.add('dark')}catch(e){}})()"}}]}],["$","body",null,{"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$La",null,{}],["$","$Lb",null,{"copy":{"locale":"en","otherLocale":{"code":"nl","label":"NL","href":"/"},"skip":"Skip to content","nav":[{"label":"Services","href":"/en/services/"},{"label":"How it works","href":"/en/how-it-works/"},{"label":"About","href":"/en/about/"},{"label":"FAQ","href":"/en/faq/"},{"label":"Blog","href":"/en/blog/"}],"apply":"Apply","menu":"Menu","theme":{"light":"Light theme","dark":"Dark theme"},"hero":{"title":"F2F agency for creators who want more","lead":"You make the work.","phrases":["We handle the marketing.","We chat 24/7, in your voice.","We plan your content.","We protect your work."],"body":"Maison Management is an F2F agency based in the Netherlands. We take marketing, chatting, planning and protection of your account off your hands. You stay in charge, and your accounts stay yours.","primary":"Apply now","secondary":"Explore our services","facts":["Creators aged 18+ only","Beginners welcome","Netherlands & Belgium"],"week":{"title":"This week","rows":[["Mon","Photo set","Approved"],["Wed","Story series","Scheduled"],["Fri","Q&A","Draft"],["Sun","Monthly report","Ready"]]},"messages":{"title":"Messages","body":"Your voice, within your boundaries"},"report":{"title":"Monthly report","rows":["New fans","Messages","Next step"]}},"compare":{"title":"Doing it all yourself, or a team behind you","lead":"You can do everything yourself, hire separate freelancers or work with an agency. This is the difference in practice.","solo":{"title":"On your own or with loose help","sub":"Lots of work, little overview","items":["You answer every message","You work out what works","You chase leaked content","You manage everyone"]},"us":{"title":"Maison Management","sub":"One team, one point of contact","items":["A dedicated manager who knows your account","Chatters within boundaries you approve","A monthly report with clear numbers","Your accounts and content stay yours"]}},"services":{"title":"Everything your account needs","lead":"Seven services under one roof. Take all of them, or only what you need right now.","items":[{"title":"Account growth & marketing strategy","body":"A growth plan that fits your brand, your audience and the pace you want. We adjust it every month based on what the numbers show."},{"title":"Fan chatting & engagement","body":"A 24/7 chat team that writes in your voice, within boundaries you set and approve yourself, and makes fans feel seen."},{"title":"Content planning & scheduling","body":"A calm, predictable calendar. You know what to make and when; we make sure it goes live at the right moment."},{"title":"Social media promotion","body":"Visibility on Instagram, TikTok, X and Reddit, with content that respects the rules and culture of each platform."},{"title":"Branding & positioning","body":"A recognisable brand: one story, one visual language and one voice, from profile picture to welcome message."},{"title":"Privacy & DMCA leak protection","body":"Protecting your content and your identity: we search for leaked content and file takedown requests."},{"title":"Analytics & pricing strategy","body":"Decisions based on data: what works, what doesn't, and which prices suit your audience."}]},"process":{"title":"How we work","lead":"Six steps, from the first conversation to the monthly report. You always know where you stand.","steps":[{"title":"Introduction","body":"A no-obligation conversation on WhatsApp, Telegram or video call. We get to know your goals, your boundaries and your schedule."},{"title":"Audit","body":"We review your account, your pricing and your socials, and show you where we see opportunities."},{"title":"Proposal & agreement","body":"A clear proposal in writing: services, commission, term and notice period. No small print."},{"title":"Onboarding","body":"We document your brand, your voice and your boundaries, and set up secure access."},{"title":"Execution","body":"Daily chatting, weekly planning and continuous promotion. You create, we handle the rest."},{"title":"Reporting & adjusting","body":"A clear overview every month, and a conversation about what we do next."}],"more":"The full process"},"team":{"title":"Remote, and still close","lead":"We work with creators across the Netherlands and Belgium, from Groningen to Ghent. Everything happens remotely, discreetly and in the language you prefer.","points":[{"title":"One point of contact","body":"A manager who knows your account and whom you can message directly, with no call centre or changing faces."},{"title":"Dutch or English","body":"Conversations, reports and agreements in the language you are comfortable with."}]},"guarantees":{"title":"In writing","lead":"Trust should be something you can check. So we don't promise amounts; we put in writing what you can expect from us.","items":[{"title":"Your accounts stay yours","body":"You remain the owner of your F2F account and your content. We use two-factor authentication, and you can revoke our access at any time.","question":"Do I have to share my password?"},{"title":"You approve","body":"Nothing goes live without your approval. Chatters work to a voice and a boundaries list you approve yourself, and you can always read along.","question":"Who answers my fans' messages?"},{"title":"You can stay anonymous","body":"Work under a stage name, without your face and without identifying details. We plan content that fits that choice.","question":"Can I stay anonymous?"},{"title":"Clear costs, no guarantees","body":"You pay a fixed percentage of your net earnings: [COMMISSION_PERCENTAGE]. We don't guarantee earnings; we do guarantee honest monthly reports.","question":"What does F2F management cost?"}],"kvk":"Maison Management is registered with the Dutch Chamber of Commerce (KvK) under number [KVK-NUMMER]."},"blog":{"title":"From the blog","all":"All articles","read":"Read the article","posts":[{"tag":"Working together","minutes":"5 min read","title":"What does an F2F agency actually do?","body":"An agency takes over the business work around your account. What that means in practice, what stays yours, and when it makes sense."},{"tag":"Privacy","minutes":"6 min read","title":"Staying anonymous as a creator: how to do it","body":"Many creators don't want to be recognised. That takes no secrets, only habits. A practical list, from your name to the background of your photos."},{"tag":"Choosing","minutes":"5 min read","title":"Choosing an F2F agency: seven questions before you sign","body":"An agency gets access to your account, your fans and your earnings. Ask these seven questions before you say yes to anyone."}]},"faq":{"title":"Frequently asked questions about F2F management","items":[{"q":"What does an F2F agency actually do?","a":"An F2F agency takes over the business side of your account: marketing and promotion, answering messages, content planning, pricing strategy and leak protection. You focus on creating; we take care of the rest."},{"q":"Who is Maison Management for?","a":"For creators aged 18 and over who want to work more professionally, whether you are just starting or already have an audience. We mainly work with creators in the Netherlands and Belgium, in Dutch and English."},{"q":"Do I need a large following to apply?","a":"No. We look at where you are now and where you want to go. Creators who haven't started yet can apply too."}],"all":"All frequently asked questions"},"cta":{"title":"A conversation costs you nothing.","body":"Tell us where you are and where you want to go. We reply personally, with no obligation. For creators aged 18 and over only.","primary":"Apply now","whatsapp":"Message us on WhatsApp"},"footer":{"tagline":"Independent F2F management for creators aged 18 and over in the Netherlands and Belgium.","navTitle":"Navigation","rights":"All rights reserved."},"cookies":{"title":"Only what's needed","body":"We only use what the site needs to work. With your consent we also count visits anonymously. No advertising.","accept":"Accept","decline":"Decline"}},"altHref":"$undefined"}],"$Lc","$Ld","$Le","$Lf"],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q10"}]]
+6:[["children",{"s":"(en)","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q7"}]]
+0:{"P":null,"c":["","en","services",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"0HaeqKUBsvOBil5GCBQC-"}
+1c:I[22016,["$8","$9"],""]
+1d:I[40244,["$8","$9"],"default"]
+1f:I[97367,["$2"],"OutletBoundary"]
+5:C
+c:["$","main",null,{"id":"main","tabIndex":-1,"className":"outline-none","children":["$","section",null,{"className":"relative isolate flex min-h-[80svh] items-center overflow-hidden px-5 pt-[72px] sm:px-8","children":[["$","div",null,{"aria-hidden":true,"className":"absolute inset-0 -z-10 bg-[radial-gradient(55%_60%_at_80%_20%,var(--accent-soft)_0%,transparent_70%)]"}],["$","div",null,{"className":"mx-auto w-full max-w-[1320px] py-16","children":[["$","p",null,{"className":"font-serif text-[clamp(5rem,3rem+10vw,11rem)] leading-none text-accent","children":"404"}],["$","h1",null,{"className":"mt-6 text-[clamp(2.2rem,1.5rem+3vw,3.8rem)]","children":"Page not found"}],["$","p",null,{"className":"mt-4 max-w-[52ch] text-lg text-foreground-soft","children":["This page doesn't exist or has moved.",["$","span",null,{"lang":"nl","className":"mt-1 block text-muted","children":"Deze pagina bestaat niet of is verplaatst."}]]}],["$","div",null,{"className":"mt-9 flex flex-wrap gap-3","children":[["$","$L1c",null,{"href":"/en/","className":"rounded-full bg-primary px-6 py-3.5 font-medium text-on-primary","children":"Go to the homepage"}],["$","$L1c",null,{"href":"/","lang":"nl","className":"rounded-full border border-border-strong px-6 py-3.5 font-medium hover:bg-accent-soft","children":"Naar de Nederlandse homepage"}]]}]]}]]}]}]
+d:["$","footer",null,{"className":"border-t border-border pb-28 sm:pb-10","children":[["$","div",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-[1.4fr_1fr]","children":[["$","div",null,{"children":[["$","span",null,{"className":"inline-flex items-baseline gap-[0.15em] text-[1.2rem] leading-none ","children":[["$","span",null,{"className":"font-serif font-semibold tracking-[-0.02em]","children":"Maison"}],["$","span",null,{"className":"font-sans font-medium text-muted","children":"Management"}]]}],["$","p",null,{"className":"mt-4 max-w-[40ch] text-sm text-muted","children":"Independent F2F management for creators aged 18 and over in the Netherlands and Belgium."}]]}],["$","nav",null,{"aria-labelledby":"footer-nav","children":[["$","h2",null,{"id":"footer-nav","className":"font-sans text-sm font-semibold uppercase tracking-[0.14em] text-muted","children":"Navigation"}],["$","ul",null,{"className":"mt-4 grid grid-cols-2 gap-2 text-sm","children":[[["$","li","/en/services/",{"children":["$","$L1c",null,{"href":"/en/services/","className":"text-foreground-soft hover:text-foreground","children":"Services"}]}],["$","li","/en/how-it-works/",{"children":["$","$L1c",null,{"href":"/en/how-it-works/","className":"text-foreground-soft hover:text-foreground","children":"How it works"}]}],["$","li","/en/about/",{"children":["$","$L1c",null,{"href":"/en/about/","className":"text-foreground-soft hover:text-foreground","children":"About"}]}],["$","li","/en/faq/",{"children":["$","$L1c",null,{"href":"/en/faq/","className":"text-foreground-soft hover:text-foreground","children":"FAQ"}]}],["$","li","/en/blog/",{"children":["$","$L1c",null,{"href":"/en/blog/","className":"text-foreground-soft hover:text-foreground","children":"Blog"}]}]],["$","li",null,{"children":["$","$L1c",null,{"href":"/en/apply/","className":"text-foreground-soft hover:text-foreground","children":"Apply"}]}],["$","li",null,{"children":["$","$L1c",null,{"href":"/en/privacy/","className":"text-foreground-soft hover:text-foreground","children":"Privacy policy"}]}],["$","li",null,{"children":["$","$L1c",null,{"href":"/en/cookies/","className":"text-foreground-soft hover:text-foreground","children":"Cookie policy"}]}]]}]]}]]}],["$","p",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 text-xs text-muted","children":["© 2026 Maison Management. ","All rights reserved."]}]]}]
+e:["$","div",null,{"className":"fixed inset-x-3 bottom-3 z-40 grid grid-cols-2 gap-2 rounded-full border border-glass-border bg-glass p-1.5 backdrop-blur-xl sm:hidden","children":[["$","$L1c",null,{"href":"/en/apply/","className":"rounded-full bg-primary py-3 text-center text-sm font-medium text-on-primary","children":"Apply"}],["$","a",null,{"href":"https://wa.me/[WHATSAPP_NUMBER]?text=Hi%20Maison%20Management%2C%20I'm%20a%20creator%20and%20I'd%20like%20to%20know%20more%20about%20your%20management.","className":"rounded-full py-3 text-center text-sm font-medium","children":"WhatsApp"}]]}]
+f:["$","$L1d",null,{"copy":"$7:0:1:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:copy"}]
+11:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1e",[["$","script","script-0",{"src":"/maison-management-next/_next/static/chunks/3ry0o1jm-nu3i.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/maison-management-next/_next/static/chunks/2kce-0p_5hqjo.js","async":true,"nonce":"$undefined"}]],["$","$L1f",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]]}]
+21:T9ba,{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "F2F management agency services",
+ "serviceType": "F2F management",
+ "url": "https://[DOMAIN]/en/services/",
+ "provider": {
+  "@type": "Organization",
+  "@id": "https://[DOMAIN]/#organization",
+  "name": "Maison Management"
+ },
+ "areaServed": [
+  {
+   "@type": "Country",
+   "name": "Netherlands"
+  },
+  {
+   "@type": "Country",
+   "name": "Belgium"
+  }
+ ],
+ "availableLanguage": [
+  "nl",
+  "en"
+ ],
+ "audience": {
+  "@type": "PeopleAudience",
+  "suggestedMinAge": 18
+ },
+ "hasOfferCatalog": {
+  "@type": "OfferCatalog",
+  "name": "F2F management agency services",
+  "itemListElement": [
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Account growth & marketing strategy",
+     "description": "A growth plan that fits your brand, your audience and the pace you want. We adjust it every month based on what the numbers show."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Fan chatting & engagement",
+     "description": "A 24/7 chat team that writes in your voice, within boundaries you set and approve yourself, and makes fans feel seen."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Content planning & scheduling",
+     "description": "A calm, predictable calendar. You know what to make and when; we make sure it goes live at the right moment."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Social media promotion",
+     "description": "Visibility on Instagram, TikTok, X and Reddit, with content that respects the rules and culture of each platform."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Branding & positioning",
+     "description": "A recognisable brand: one story, one visual language and one voice, from profile picture to welcome message."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Privacy & DMCA leak protection",
+     "description": "Protecting your content and your identity: we search for leaked content and file takedown requests."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Analytics & pricing strategy",
+     "description": "Decisions based on data: what works, what doesn't, and which prices suit your audience."
+    }
+   }
+  ]
+ }
+}1e:[["$","$La",null,{}],["$","$Lb",null,{"copy":"$7:0:1:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:copy","altHref":"/diensten/"}],["$","main",null,{"id":"main","tabIndex":-1,"className":"outline-none","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$21"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n \"@context\": \"https://schema.org\",\n \"@type\": \"BreadcrumbList\",\n \"itemListElement\": [\n  {\n   \"@type\": \"ListItem\",\n   \"position\": 1,\n   \"name\": \"Home\",\n   \"item\": \"https://[DOMAIN]/en/\"\n  },\n  {\n   \"@type\": \"ListItem\",\n   \"position\": 2,\n   \"name\": \"Services\",\n   \"item\": \"https://[DOMAIN]/en/services/\"\n  }\n ]\n}"}}]],["$","section",null,{"className":"page-hero relative isolate overflow-hidden pt-[72px]","children":[["$","div",null,{"aria-hidden":true,"className":"absolute inset-0 -z-10 bg-[radial-gradient(55%_70%_at_88%_10%,var(--accent-soft)_0%,transparent_70%)]"}],"$L22"]}],"$L23","$L24"]}],"$L25","$L26","$L27"]
+29:I[4089,["$8","$9"],"default"]
+22:["$","div",null,{"className":"mx-auto w-full max-w-[1320px] px-5 sm:px-8 grid items-center gap-10 pb-[clamp(3rem,2rem+4vw,6rem)] pt-[clamp(2.5rem,1.5rem+4vw,5.5rem)] lg:grid-cols-[1.35fr_1fr]","children":[["$","div",null,{"className":"max-w-[760px]","children":[["$","nav",null,{"aria-label":"Breadcrumb","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted","children":[["$","li","0",{"className":"flex items-center gap-2","aria-current":"$undefined","children":[false,["$","$L1c",null,{"href":"/en/","className":"hover:text-foreground","children":"Home"}]]}],["$","li","1",{"className":"flex items-center gap-2","aria-current":"page","children":[["$","span",null,{"aria-hidden":true,"className":"text-border-strong","children":"/"}],["$","span",null,{"className":"text-foreground-soft","children":"Services"}]]}]]}]}],null,["$","h1",null,{"className":"mt-8 text-[clamp(2.5rem,1.5rem+4vw,4.6rem)]","dangerouslySetInnerHTML":{"__html":"Full F2F management, under one roof"}}],["$","p",null,{"className":"mt-6 max-w-[60ch] text-[clamp(1.05rem,0.98rem+0.3vw,1.2rem)] text-foreground-soft","dangerouslySetInnerHTML":{"__html":"Strategy, chatting, planning, promotion, branding, protection and analytics. Seven services that serve one goal: an account that grows professionally, on your terms."}}]]}],["$","div",null,{"aria-hidden":true,"className":"page-art mx-auto w-full max-w-[380px] rounded-panel border border-glass-border bg-glass p-8 shadow-[0_30px_80px_-40px_var(--shadow-strong)] backdrop-blur-[18px] max-lg:hidden","dangerouslySetInnerHTML":{"__html":"<svg class=\"art\" viewBox=\"0 0 300 300\" width=\"300\" height=\"300\" aria-hidden=\"true\" focusable=\"false\">\n<rect class=\"a-fill\" x=\"20\" y=\"20\" width=\"80\" height=\"80\"/><rect class=\"a-paper\" x=\"110\" y=\"20\" width=\"80\" height=\"80\"/><rect class=\"a-fill\" x=\"200\" y=\"20\" width=\"80\" height=\"80\"/>\n<rect class=\"a-paper\" x=\"20\" y=\"110\" width=\"80\" height=\"80\"/><rect class=\"a-accent\" x=\"110\" y=\"110\" width=\"80\" height=\"80\"/><rect class=\"a-paper\" x=\"200\" y=\"110\" width=\"80\" height=\"80\"/>\n<rect class=\"a-fill\" x=\"20\" y=\"200\" width=\"80\" height=\"80\"/><rect class=\"a-paper\" x=\"110\" y=\"200\" width=\"80\" height=\"80\"/><rect class=\"a-fill\" x=\"200\" y=\"200\" width=\"80\" height=\"80\"/>\n<path class=\"a-line\" d=\"M20 20h260v260H20zM110 20v260M200 20v260M20 110h260M20 200h260\"/></svg>"}}]]}]
+28:T1edd,<section class="section" aria-labelledby="ov-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="ov-title">Choose what you need</h2></div>
+  <div class="split__body prose">
+   <p>A successful F2F account runs on far more than content alone. Messages need answering, new fans need finding, prices need setting and leaks need fighting. As an F2F management agency we take those tasks off your hands. You can choose full management or individual services; in the introductory call we work out together what suits you.</p>
+<p>Every service is delivered by a dedicated team that knows your brand, your voice and your boundaries. Below you can read what we do for each part and what you can expect from us.</p>
+  </div>
+ </div>
+</section>
+<section class="section" id="growth" aria-labelledby="growth-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="growth-title">Account growth & marketing strategy</h2></div>
+  <div class="split__body prose">
+   <p>Growth starts with a clear plan. We map where you are today: who your fans are, which content performs, how your profile comes across and where new subscribers come from. From there we build a marketing strategy with concrete monthly goals.</p><p>That strategy does not sit in a drawer. We test offers, campaigns and profile copy, measure what works and drop what doesn't. You always see which choices we make and why.</p>
+   <h3>What this includes</h3>
+   <ul><li>Audit of your current account and audience</li><li>Growth plan with monthly goals</li><li>Campaigns, promotions and collaborations</li><li>Monthly review and adjustment</li></ul>
+  </div>
+ </div>
+</section><section class="section section--deep" id="chatting" aria-labelledby="chatting-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="chatting-title">Fan chatting & engagement</h2></div>
+  <div class="split__body prose">
+   <p>Fans stay when they feel heard. Our chatters answer messages quickly and personally, at night and at weekends too. Before they start, we agree with you how you talk, where your boundaries are and what you never want.</p><p>The team works in shifts with fixed points of contact and a clear handover. Quality comes before speed: we aim for respectful conversations that fit your brand, not pushy selling. You can read along and adjust at any time.</p>
+   <h3>What this includes</h3>
+   <ul><li>24/7 coverage in shifts</li><li>Tone-of-voice guide and boundaries list</li><li>Dutch- and English-speaking chatters</li><li>Quality checks and feedback</li></ul>
+  </div>
+ </div>
+</section><section class="section" id="planning" aria-labelledby="planning-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="planning-title">Content planning & scheduling</h2></div>
+  <div class="split__body prose">
+   <p>Many creators get stuck on what to post today. We take that off your plate with a content calendar that looks ahead: themes, shoots and releases are planned weeks in advance around your own schedule.</p><p>You deliver content when it suits you; we schedule it for the times your fans are most active. Nothing goes live without your approval.</p>
+   <h3>What this includes</h3>
+   <ul><li>Monthly and weekly planning</li><li>Shot lists and briefs</li><li>Scheduling at the best times</li><li>Your approval before anything is published</li></ul>
+  </div>
+ </div>
+</section><section class="section section--deep" id="social" aria-labelledby="social-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="social-title">Social media promotion</h2></div>
+  <div class="split__body prose">
+   <p>New fans rarely find you on F2F.com itself. They discover you on Instagram, TikTok, X or Reddit. Every platform has its own rules and its own way of talking, and we shape your promotion around that.</p><p>We build a promotion plan per channel, create or edit suitable content and follow each platform's guidelines so your accounts are not put at needless risk. We optimise existing accounts and set up new ones where it makes sense.</p>
+   <h3>What this includes</h3>
+   <ul><li>Instagram and TikTok: short video and stories</li><li>X: daily presence and conversation</li><li>Reddit: relevant communities, within the rules</li><li>Profile and bio-link optimisation</li></ul>
+  </div>
+ </div>
+</section><section class="section" id="branding" aria-labelledby="branding-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="branding-title">Branding & positioning</h2></div>
+  <div class="split__body prose">
+   <p>A strong brand makes you recognisable among thousands of other creators. We help you decide what you stand for, who you create for and how you show it.</p><p>We turn that into practical choices: your name and handle, profile copy, the colours and style of your visuals, and the voice you and your chatters write in. Everything a fan sees from you then feels like one whole.</p>
+   <h3>What this includes</h3>
+   <ul><li>Brand story and positioning</li><li>Name, handle and profile copy</li><li>Visual guidelines for content</li><li>Tone of voice across every channel</li></ul>
+  </div>
+ </div>
+</section><section class="section section--deep" id="protection" aria-labelledby="protection-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="protection-title">Privacy & DMCA leak protection</h2></div>
+  <div class="split__body prose">
+   <p>Leaked content is one of creators' biggest worries. We regularly check whether your content appears online without permission and file DMCA takedown requests with websites, hosts and search engines. Nobody can guarantee complete removal, but we make life as hard as possible for anyone sharing your work without consent.</p><p>We also help you protect your privacy: no identifying details in your content, safe handling of passwords and access, and advice on keeping your private life and creator life apart.</p>
+   <h3>What this includes</h3>
+   <ul><li>Regular leak monitoring</li><li>DMCA takedown requests</li><li>Advice on anonymity and geolocation</li><li>Secure access with two-factor authentication</li></ul>
+  </div>
+ </div>
+</section><section class="section" id="analytics" aria-labelledby="analytics-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="analytics-title">Analytics & pricing strategy</h2></div>
+  <div class="split__body prose">
+   <p>We review the numbers every week: new and lapsed subscribers, messages, purchases and how your promotion performs. We walk you through those insights in a clear monthly overview, without jargon.</p><p>Based on that, we advise on your subscription price, bundles, promotions and the price of paid messages. The goal is a pricing strategy that feels fair to your fans and reflects the value of your content.</p>
+   <h3>What this includes</h3>
+   <ul><li>Weekly account analysis</li><li>Clear monthly report</li><li>Advice on subscription price and bundles</li><li>Testing promotions and prices</li></ul>
+  </div>
+ </div>
+</section>
+<section class="section" aria-labelledby="nd-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="nd-title">What we don't do</h2></div>
+  <div class="split__body prose">
+   <ul><li>We don't guarantee earnings or subscriber numbers. Nobody can honestly promise that.</li><li>We don't buy fake followers or fans and don't use methods that put your accounts at risk.</li><li>We publish nothing without your approval and never ask for content outside your boundaries.</li><li>We don't work with anyone under 18. We verify age and identity before we start.</li></ul>
+   <p>Curious what a partnership looks like? Read <a href="/maison-management-next/en/how-it-works/">how it works in six steps</a>, browse the <a href="/maison-management-next/en/faq/">frequently asked questions</a> or <a href="/maison-management-next/en/apply/">apply right away</a>.</p>
+  </div>
+ </div>
+</section>2a:I[27201,["$2"],"IconMark"]
+23:["$","div",null,{"className":"page-body","dangerouslySetInnerHTML":{"__html":"$28"}}]
+24:["$","$L29","/en/services/",{"locale":"en"}]
+25:["$","footer",null,{"className":"border-t border-border pb-28 sm:pb-10","children":[["$","div",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-[1.4fr_1fr]","children":[["$","div",null,{"children":[["$","span",null,{"className":"inline-flex items-baseline gap-[0.15em] text-[1.2rem] leading-none ","children":[["$","span",null,{"className":"font-serif font-semibold tracking-[-0.02em]","children":"Maison"}],["$","span",null,{"className":"font-sans font-medium text-muted","children":"Management"}]]}],["$","p",null,{"className":"mt-4 max-w-[40ch] text-sm text-muted","children":"Independent F2F management for creators aged 18 and over in the Netherlands and Belgium."}]]}],["$","nav",null,{"aria-labelledby":"footer-nav","children":[["$","h2",null,{"id":"footer-nav","className":"font-sans text-sm font-semibold uppercase tracking-[0.14em] text-muted","children":"Navigation"}],["$","ul",null,{"className":"mt-4 grid grid-cols-2 gap-2 text-sm","children":[[["$","li","/en/services/",{"children":["$","$L1c",null,{"href":"/en/services/","className":"text-foreground-soft hover:text-foreground","children":"Services"}]}],["$","li","/en/how-it-works/",{"children":["$","$L1c",null,{"href":"/en/how-it-works/","className":"text-foreground-soft hover:text-foreground","children":"How it works"}]}],["$","li","/en/about/",{"children":["$","$L1c",null,{"href":"/en/about/","className":"text-foreground-soft hover:text-foreground","children":"About"}]}],["$","li","/en/faq/",{"children":["$","$L1c",null,{"href":"/en/faq/","className":"text-foreground-soft hover:text-foreground","children":"FAQ"}]}],["$","li","/en/blog/",{"children":["$","$L1c",null,{"href":"/en/blog/","className":"text-foreground-soft hover:text-foreground","children":"Blog"}]}]],["$","li",null,{"children":["$","$L1c",null,{"href":"/en/apply/","className":"text-foreground-soft hover:text-foreground","children":"Apply"}]}],["$","li",null,{"children":["$","$L1c",null,{"href":"/en/privacy/","className":"text-foreground-soft hover:text-foreground","children":"Privacy policy"}]}],["$","li",null,{"children":["$","$L1c",null,{"href":"/en/cookies/","className":"text-foreground-soft hover:text-foreground","children":"Cookie policy"}]}]]}]]}]]}],["$","p",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 text-xs text-muted","children":["© 2026 Maison Management. ","All rights reserved."]}]]}]
+26:["$","div",null,{"className":"fixed inset-x-3 bottom-3 z-40 grid grid-cols-2 gap-2 rounded-full border border-glass-border bg-glass p-1.5 backdrop-blur-xl sm:hidden","children":[["$","$L1c",null,{"href":"/en/apply/","className":"rounded-full bg-primary py-3 text-center text-sm font-medium text-on-primary","children":"Apply"}],["$","a",null,{"href":"https://wa.me/[WHATSAPP_NUMBER]?text=Hi%20Maison%20Management%2C%20I'm%20a%20creator%20and%20I'd%20like%20to%20know%20more%20about%20your%20management.","className":"rounded-full py-3 text-center text-sm font-medium","children":"WhatsApp"}]]}]
+27:["$","$L1d",null,{"copy":"$7:0:1:d:r:props:children:1:props:children:1:props:children:props:notFound:0:1:props:copy"}]
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f7f4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0a0f14","media":"(prefers-color-scheme: dark)"}]]
+1a:[["$","title","0",{"children":"F2F Management Agency Services | Maison Management"}],["$","meta","1",{"name":"description","content":"Full-service F2F management: growth strategy, 24/7 chatters, content planning, promotion, branding, DMCA protection and pricing advice."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/en/services/"}],["$","link","4",{"rel":"alternate","hrefLang":"nl","href":"http://localhost:3000/diensten/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"http://localhost:3000/diensten/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"http://localhost:3000/en/services/"}],["$","meta","7",{"property":"og:title","content":"F2F Management Agency Services | Maison Management"}],["$","meta","8",{"property":"og:description","content":"Full-service F2F management: growth strategy, 24/7 chatters, content planning, promotion, branding, DMCA protection and pricing advice."}],["$","meta","9",{"property":"og:url","content":"http://localhost:3000/en/services/"}],["$","meta","10",{"property":"og:site_name","content":"Maison Management"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"F2F Management Agency Services | Maison Management"}],["$","meta","13",{"name":"twitter:description","content":"Full-service F2F management: growth strategy, 24/7 chatters, content planning, promotion, branding, DMCA protection and pricing advice."}],["$","link","14",{"rel":"icon","href":"/maison-management-next/favicon.svg"}],["$","$L2a","15",{}]]
+20:null

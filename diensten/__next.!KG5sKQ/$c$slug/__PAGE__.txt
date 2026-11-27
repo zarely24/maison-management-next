@@ -1,0 +1,216 @@
+3:"$Sreact.fragment"
+4:"/maison-management-next/_next/static/chunks/1ua2kfq9s-me6.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/maison-management-next/_next/static/chunks/3ry0o1jm-nu3i.js"
+c:"/maison-management-next/_next/static/chunks/2kce-0p_5hqjo.js"
+d:I[20032,["$b","$c"],"default"]
+e:I[2971,["$b","$c"],"default"]
+17:"ViewportBoundary"
+18:I[97367,["$4"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"$Sreact.suspense"
+1c:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","$Ld",null,{}],["$","$Le",null,{"copy":{"locale":"nl","otherLocale":{"code":"en","label":"EN","href":"/en/"},"skip":"Naar de inhoud","nav":[{"label":"Diensten","href":"/diensten/"},{"label":"Werkwijze","href":"/werkwijze/"},{"label":"Over ons","href":"/over-ons/"},{"label":"Vragen","href":"/veelgestelde-vragen/"},{"label":"Blog","href":"/blog/"}],"apply":"Meld je aan","menu":"Menu","theme":{"light":"Licht thema","dark":"Donker thema"},"hero":{"title":"F2F agency voor creators die verder willen","lead":"Jij maakt het werk.","phrases":["Wij doen de marketing.","Wij chatten 24/7, in jouw toon.","Wij plannen je content.","Wij beschermen je werk."],"body":"Maison Management is een F2F agency uit Nederland. We nemen marketing, chatting, planning en bescherming van je account uit handen. Jij houdt de regie, je accounts blijven van jou.","primary":"Meld je aan","secondary":"Bekijk onze diensten","facts":["Alleen creators van 18+","Ook als je net begint","Nederland & België"],"week":{"title":"Deze week","rows":[["Ma","Fotoset","Goedgekeurd"],["Wo","Story-reeks","Ingepland"],["Vr","Q&A","Concept"],["Zo","Maandrapport","Klaar"]]},"messages":{"title":"Berichten","body":"Jouw toon, binnen jouw grenzen"},"report":{"title":"Maandrapport","rows":["Nieuwe fans","Berichten","Volgende stap"]}},"compare":{"title":"Alles zelf doen, of een team achter je","lead":"Je kunt alles zelf doen, losse freelancers inhuren of met een agency werken. Dit is het verschil in de praktijk.","solo":{"title":"Alles zelf of losse hulp","sub":"Veel werk, weinig overzicht","items":["Jij beantwoordt elk bericht","Jij zoekt uit wat werkt","Jij jaagt gelekte content na","Jij stuurt iedereen aan"]},"us":{"title":"Maison Management","sub":"Eén team, één aanspreekpunt","items":["Een vaste manager die je account kent","Chatters binnen grenzen die jij goedkeurt","Elke maand een rapport met heldere cijfers","Je accounts en je content blijven van jou"]}},"services":{"title":"Alles wat je account nodig heeft","lead":"Zeven diensten onder één dak. Neem ze allemaal, of alleen wat je nu nodig hebt.","items":[{"title":"Accountgroei & marketingstrategie","body":"Een groeiplan dat past bij jouw merk, je doelgroep en het tempo dat jij wilt. We sturen elke maand bij op basis van wat de cijfers laten zien."},{"title":"Fan chatting & engagement","body":"Een 24/7 chatteam dat in jouw toon schrijft, binnen grenzen die jij zelf vastlegt en goedkeurt, en fans het gevoel geeft dat ze gezien worden."},{"title":"Contentplanning & scheduling","body":"Een rustige, voorspelbare kalender. Jij weet wat je wanneer maakt, wij zorgen dat het op het juiste moment online staat."},{"title":"Social media promotie","body":"Zichtbaarheid op Instagram, TikTok, X en Reddit, met content die past bij de regels en de cultuur van elk platform."},{"title":"Branding & positionering","body":"Een herkenbaar merk: één verhaal, één beeldtaal en één toon, van profielfoto tot welkomstbericht."},{"title":"Privacy & DMCA-bescherming","body":"Je content en je identiteit beschermen: we zoeken naar gelekte content en dienen verwijderverzoeken in."},{"title":"Analytics & prijsstrategie","body":"Beslissingen op basis van cijfers: wat werkt, wat niet, en welke prijzen passen bij jouw publiek."}]},"process":{"title":"Zo werken we","lead":"Zes stappen, van het eerste gesprek tot het maandrapport. Je weet altijd waar je staat.","steps":[{"title":"Kennismaking","body":"Een vrijblijvend gesprek via WhatsApp, Telegram of videocall. We leren je doelen, je grenzen en je planning kennen."},{"title":"Analyse","body":"We bekijken je account, je prijzen en je socials, en laten zien waar volgens ons de kansen liggen."},{"title":"Voorstel & afspraken","body":"Een helder voorstel op papier: diensten, commissie, looptijd en opzegtermijn. Geen kleine lettertjes."},{"title":"Onboarding","body":"We leggen je merk, je toon en je grenzen vast en richten veilige toegang in."},{"title":"Uitvoering","body":"Dagelijks chatten, wekelijks plannen en continu promoten. Jij maakt content, wij doen de rest."},{"title":"Rapportage & bijsturen","body":"Elke maand een helder overzicht en een gesprek over wat we hierna gaan doen."}],"more":"De volledige werkwijze"},"team":{"title":"Op afstand, en toch dichtbij","lead":"We werken met creators in heel Nederland en België, van Groningen tot Gent. Alles gaat op afstand, discreet en in de taal die jij wilt.","points":[{"title":"Eén vast aanspreekpunt","body":"Een manager die je account kent en die je direct kunt appen, zonder callcenter of wisselende gezichten."},{"title":"Nederlands of Engels","body":"Gesprekken, rapporten en afspraken in de taal die jij prettig vindt."}]},"guarantees":{"title":"Zwart op wit","lead":"Vertrouwen moet je kunnen controleren. Daarom beloven we geen bedragen, maar leggen we vast wat je wél van ons kunt verwachten.","items":[{"title":"Je accounts blijven van jou","body":"Jij blijft eigenaar van je F2F-account en je content. We werken met tweestapsverificatie, en je kunt onze toegang op elk moment intrekken.","question":"Moet ik mijn wachtwoord met jullie delen?"},{"title":"Jij keurt goed","body":"Niets gaat online zonder jouw akkoord. Chatters werken met een toon en een grenzenlijst die jij zelf goedkeurt, en je kunt altijd meelezen.","question":"Wie beantwoordt de berichten van mijn fans?"},{"title":"Anoniem blijven kan","body":"Werk onder een artiestennaam, zonder gezicht en zonder herleidbare details. We plannen content die bij die keuze past.","question":"Kan ik anoniem blijven?"},{"title":"Heldere kosten, geen garanties","body":"Je betaalt een vast percentage van je netto-inkomsten: [COMMISSIE_PERCENTAGE]. Inkomsten garanderen we niet; eerlijke maandrapporten wel.","question":"Wat kost F2F management bij jullie?"}],"kvk":"Maison Management staat ingeschreven bij de Kamer van Koophandel onder nummer [KVK-NUMMER]."},"blog":{"title":"Uit de blog","all":"Alle artikelen","read":"Lees het artikel","posts":[{"tag":"Samenwerken","minutes":"5 min lezen","title":"Wat doet een F2F agency precies?","body":"Een agency neemt het zakelijke werk rond je account over. Wat dat in de praktijk betekent, wat van jou blijft en wanneer het zin heeft."},{"tag":"Privacy","minutes":"6 min lezen","title":"Anoniem blijven als creator: zo pak je het aan","body":"Veel creators willen niet herkend worden. Dat vraagt geen geheimen, wel gewoontes. Een praktische lijst, van je naam tot de achtergrond van je foto's."},{"tag":"Kiezen","minutes":"5 min lezen","title":"Een F2F agency kiezen: zeven vragen voordat je tekent","body":"Een agency krijgt toegang tot je account, je fans en je inkomsten. Stel deze zeven vragen voordat je ergens ja tegen zegt."}]},"faq":{"title":"Veelgestelde vragen over F2F management","items":[{"q":"Wat doet een F2F agency precies?","a":"Een F2F agency neemt het zakelijke werk rond je account uit handen: marketing en promotie, het beantwoorden van berichten, contentplanning, prijsstrategie en bescherming tegen lekken. Jij houdt je bezig met het maken van content; wij zorgen voor de rest."},{"q":"Voor wie is Maison Management?","a":"Voor creators van 18 jaar en ouder die professioneler willen werken, of je nu net begint of al een publiek hebt. We werken vooral met creators in Nederland en België, in het Nederlands en het Engels."},{"q":"Moet ik al veel volgers hebben om me aan te melden?","a":"Nee. We kijken naar waar je nu staat en waar je naartoe wilt. Ook creators die nog moeten beginnen, kunnen zich aanmelden."}],"all":"Alle veelgestelde vragen"},"cta":{"title":"Een gesprek kost je niets.","body":"Vertel ons waar je staat en waar je naartoe wilt. We reageren persoonlijk en zonder verplichtingen. Alleen voor creators van 18 jaar en ouder.","primary":"Meld je aan","whatsapp":"WhatsApp ons"},"footer":{"tagline":"Onafhankelijk F2F management voor creators van 18 jaar en ouder in Nederland en België.","navTitle":"Navigatie","rights":"Alle rechten voorbehouden."},"cookies":{"title":"Alleen het nodige","body":"We gebruiken alleen wat de site nodig heeft om te werken. Met jouw akkoord tellen we ook anoniem bezoek. Geen advertenties.","accept":"Akkoord","decline":"Weigeren"}},"altHref":"/en/services/"}],"$Lf","$L10","$L11","$L12"],["$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$9"}}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"diensten","s":["en"]},"h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(nl)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f7f4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0a0f14","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"F2F Management Diensten | Maison Management"}],["$","meta","1",{"name":"description","content":"Volledig F2F management: groeistrategie, 24/7 F2F-chatters, contentplanning, promotie, branding, DMCA-bescherming en prijsadvies."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/diensten/"}],["$","link","4",{"rel":"alternate","hrefLang":"nl","href":"http://localhost:3000/diensten/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"http://localhost:3000/diensten/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"http://localhost:3000/en/services/"}],["$","meta","7",{"property":"og:title","content":"F2F Management Diensten | Maison Management"}],["$","meta","8",{"property":"og:description","content":"Volledig F2F management: groeistrategie, 24/7 F2F-chatters, contentplanning, promotie, branding, DMCA-bescherming en prijsadvies."}],["$","meta","9",{"property":"og:url","content":"http://localhost:3000/diensten/"}],["$","meta","10",{"property":"og:site_name","content":"Maison Management"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"F2F Management Diensten | Maison Management"}],["$","meta","13",{"name":"twitter:description","content":"Volledig F2F management: groeistrategie, 24/7 F2F-chatters, contentplanning, promotie, branding, DMCA-bescherming en prijsadvies."}],["$","link","14",{"rel":"icon","href":"/maison-management-next/favicon.svg"}],["$","$L1c","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1d","v":null,"s":"$9"}},"a":"$@1e","u":"$@1f","b":"0HaeqKUBsvOBil5GCBQC-"}
+25:I[22016,["$b","$c"],""]
+26:I[40244,["$b","$c"],"default"]
+27:I[97367,["$4"],"OutletBoundary"]
+20:T9cc,{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "F2F management",
+ "serviceType": "F2F management",
+ "url": "https://[DOMAIN]/diensten/",
+ "provider": {
+  "@type": "Organization",
+  "@id": "https://[DOMAIN]/#organization",
+  "name": "Maison Management"
+ },
+ "areaServed": [
+  {
+   "@type": "Country",
+   "name": "Netherlands"
+  },
+  {
+   "@type": "Country",
+   "name": "Belgium"
+  }
+ ],
+ "availableLanguage": [
+  "nl",
+  "en"
+ ],
+ "audience": {
+  "@type": "PeopleAudience",
+  "suggestedMinAge": 18
+ },
+ "hasOfferCatalog": {
+  "@type": "OfferCatalog",
+  "name": "F2F management",
+  "itemListElement": [
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Accountgroei & marketingstrategie",
+     "description": "Een groeiplan dat past bij jouw merk, je doelgroep en het tempo dat jij wilt. We sturen elke maand bij op basis van wat de cijfers laten zien."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Fan chatting & engagement",
+     "description": "Een 24/7 chatteam dat in jouw toon schrijft, binnen grenzen die jij zelf vastlegt en goedkeurt, en fans het gevoel geeft dat ze gezien worden."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Contentplanning & scheduling",
+     "description": "Een rustige, voorspelbare kalender. Jij weet wat je wanneer maakt, wij zorgen dat het op het juiste moment online staat."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Social media promotie",
+     "description": "Zichtbaarheid op Instagram, TikTok, X en Reddit, met content die past bij de regels en de cultuur van elk platform."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Branding & positionering",
+     "description": "Een herkenbaar merk: één verhaal, één beeldtaal en één toon, van profielfoto tot welkomstbericht."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Privacy & DMCA-bescherming",
+     "description": "Je content en je identiteit beschermen: we zoeken naar gelekte content en dienen verwijderverzoeken in."
+    }
+   },
+   {
+    "@type": "Offer",
+    "itemOffered": {
+     "@type": "Service",
+     "name": "Analytics & prijsstrategie",
+     "description": "Beslissingen op basis van cijfers: wat werkt, wat niet, en welke prijzen passen bij jouw publiek."
+    }
+   }
+  ]
+ }
+}f:["$","main",null,{"id":"main","tabIndex":-1,"className":"outline-none","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}],["$","script","1",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n \"@context\": \"https://schema.org\",\n \"@type\": \"BreadcrumbList\",\n \"itemListElement\": [\n  {\n   \"@type\": \"ListItem\",\n   \"position\": 1,\n   \"name\": \"Home\",\n   \"item\": \"https://[DOMAIN]/\"\n  },\n  {\n   \"@type\": \"ListItem\",\n   \"position\": 2,\n   \"name\": \"Diensten\",\n   \"item\": \"https://[DOMAIN]/diensten/\"\n  }\n ]\n}"}}]],["$","section",null,{"className":"page-hero relative isolate overflow-hidden pt-[72px]","children":[["$","div",null,{"aria-hidden":true,"className":"absolute inset-0 -z-10 bg-[radial-gradient(55%_70%_at_88%_10%,var(--accent-soft)_0%,transparent_70%)]"}],["$","div",null,{"className":"mx-auto w-full max-w-[1320px] px-5 sm:px-8 grid items-center gap-10 pb-[clamp(3rem,2rem+4vw,6rem)] pt-[clamp(2.5rem,1.5rem+4vw,5.5rem)] lg:grid-cols-[1.35fr_1fr]","children":["$L21","$L22"]}]]}],"$L23","$L24"]}]
+10:["$","footer",null,{"className":"border-t border-border pb-28 sm:pb-10","children":[["$","div",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-[1.4fr_1fr]","children":[["$","div",null,{"children":[["$","span",null,{"className":"inline-flex items-baseline gap-[0.15em] text-[1.2rem] leading-none ","children":[["$","span",null,{"className":"font-serif font-semibold tracking-[-0.02em]","children":"Maison"}],["$","span",null,{"className":"font-sans font-medium text-muted","children":"Management"}]]}],["$","p",null,{"className":"mt-4 max-w-[40ch] text-sm text-muted","children":"Onafhankelijk F2F management voor creators van 18 jaar en ouder in Nederland en België."}]]}],["$","nav",null,{"aria-labelledby":"footer-nav","children":[["$","h2",null,{"id":"footer-nav","className":"font-sans text-sm font-semibold uppercase tracking-[0.14em] text-muted","children":"Navigatie"}],["$","ul",null,{"className":"mt-4 grid grid-cols-2 gap-2 text-sm","children":[[["$","li","/diensten/",{"children":["$","$L25",null,{"href":"/diensten/","className":"text-foreground-soft hover:text-foreground","children":"Diensten"}]}],["$","li","/werkwijze/",{"children":["$","$L25",null,{"href":"/werkwijze/","className":"text-foreground-soft hover:text-foreground","children":"Werkwijze"}]}],["$","li","/over-ons/",{"children":["$","$L25",null,{"href":"/over-ons/","className":"text-foreground-soft hover:text-foreground","children":"Over ons"}]}],["$","li","/veelgestelde-vragen/",{"children":["$","$L25",null,{"href":"/veelgestelde-vragen/","className":"text-foreground-soft hover:text-foreground","children":"Vragen"}]}],["$","li","/blog/",{"children":["$","$L25",null,{"href":"/blog/","className":"text-foreground-soft hover:text-foreground","children":"Blog"}]}]],["$","li",null,{"children":["$","$L25",null,{"href":"/aanmelden/","className":"text-foreground-soft hover:text-foreground","children":"Meld je aan"}]}],["$","li",null,{"children":["$","$L25",null,{"href":"/privacy/","className":"text-foreground-soft hover:text-foreground","children":"Privacyverklaring"}]}],["$","li",null,{"children":["$","$L25",null,{"href":"/cookies/","className":"text-foreground-soft hover:text-foreground","children":"Cookieverklaring"}]}]]}]]}]]}],["$","p",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 text-xs text-muted","children":["© 2026 Maison Management. ","Alle rechten voorbehouden."]}]]}]
+11:["$","div",null,{"className":"fixed inset-x-3 bottom-3 z-40 grid grid-cols-2 gap-2 rounded-full border border-glass-border bg-glass p-1.5 backdrop-blur-xl sm:hidden","children":[["$","$L25",null,{"href":"/aanmelden/","className":"rounded-full bg-primary py-3 text-center text-sm font-medium text-on-primary","children":"Meld je aan"}],["$","a",null,{"href":"https://wa.me/[WHATSAPP_NUMBER]?text=Hoi%20Maison%20Management%2C%20ik%20ben%20creator%20en%20wil%20graag%20meer%20weten%20over%20jullie%20management.","className":"rounded-full py-3 text-center text-sm font-medium","children":"WhatsApp"}]]}]
+12:["$","$L26",null,{"copy":"$a:0:1:d:r:props:children:0:1:props:copy"}]
+13:["$","script","script-0",{"src":"/maison-management-next/_next/static/chunks/3ry0o1jm-nu3i.js","async":true}]
+14:["$","script","script-1",{"src":"/maison-management-next/_next/static/chunks/2kce-0p_5hqjo.js","async":true}]
+15:["$","$L27",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+1f:true
+2a:I[4089,["$b","$c"],"default"]
+9:300
+21:["$","div",null,{"className":"max-w-[760px]","children":[["$","nav",null,{"aria-label":"Kruimelpad","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted","children":[["$","li","0",{"className":"flex items-center gap-2","children":[false,["$","$L25",null,{"href":"/","className":"hover:text-foreground","children":"Home"}]]}],["$","li","1",{"className":"flex items-center gap-2","aria-current":"page","children":[["$","span",null,{"aria-hidden":true,"className":"text-border-strong","children":"/"}],["$","span",null,{"className":"text-foreground-soft","children":"Diensten"}]]}]]}]}],null,["$","h1",null,{"className":"mt-8 text-[clamp(2.5rem,1.5rem+4vw,4.6rem)]","dangerouslySetInnerHTML":{"__html":"Volledig F2F management, onder één dak"}}],["$","p",null,{"className":"mt-6 max-w-[60ch] text-[clamp(1.05rem,0.98rem+0.3vw,1.2rem)] text-foreground-soft","dangerouslySetInnerHTML":{"__html":"Strategie, chatting, planning, promotie, branding, bescherming en analyse. Zeven diensten die samen één doel dienen: een account dat professioneel groeit, op jouw voorwaarden."}}]]}]
+22:["$","div",null,{"aria-hidden":true,"className":"page-art mx-auto w-full max-w-[380px] rounded-panel border border-glass-border bg-glass p-8 shadow-[0_30px_80px_-40px_var(--shadow-strong)] backdrop-blur-[18px] max-lg:hidden","dangerouslySetInnerHTML":{"__html":"<svg class=\"art\" viewBox=\"0 0 300 300\" width=\"300\" height=\"300\" aria-hidden=\"true\" focusable=\"false\">\n<rect class=\"a-fill\" x=\"20\" y=\"20\" width=\"80\" height=\"80\"/><rect class=\"a-paper\" x=\"110\" y=\"20\" width=\"80\" height=\"80\"/><rect class=\"a-fill\" x=\"200\" y=\"20\" width=\"80\" height=\"80\"/>\n<rect class=\"a-paper\" x=\"20\" y=\"110\" width=\"80\" height=\"80\"/><rect class=\"a-accent\" x=\"110\" y=\"110\" width=\"80\" height=\"80\"/><rect class=\"a-paper\" x=\"200\" y=\"110\" width=\"80\" height=\"80\"/>\n<rect class=\"a-fill\" x=\"20\" y=\"200\" width=\"80\" height=\"80\"/><rect class=\"a-paper\" x=\"110\" y=\"200\" width=\"80\" height=\"80\"/><rect class=\"a-fill\" x=\"200\" y=\"200\" width=\"80\" height=\"80\"/>\n<path class=\"a-line\" d=\"M20 20h260v260H20zM110 20v260M200 20v260M20 110h260M20 200h260\"/></svg>"}}]
+29:T2032,<section class="section" aria-labelledby="ov-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="ov-title">Kies wat je nodig hebt</h2></div>
+  <div class="split__body prose">
+   <p>Een succesvol F2F-account draait op veel meer dan content alleen. Er moeten berichten beantwoord worden, nieuwe fans gevonden, prijzen bepaald en lekken bestreden. Als F2F-bureau nemen we die taken van je over. Je kunt kiezen voor volledig F2F management of voor losse onderdelen; in het kennismakingsgesprek kijken we samen wat bij je past.</p>
+<p>Elke dienst wordt uitgevoerd door een vast team dat je merk, je toon en je grenzen kent. Hieronder lees je per onderdeel wat we doen en wat je van ons kunt verwachten.</p>
+  </div>
+ </div>
+</section>
+<section class="section" id="groei" aria-labelledby="groei-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="groei-title">Accountgroei & marketingstrategie</h2></div>
+  <div class="split__body prose">
+   <p>Groei begint met een duidelijk plan. We brengen in kaart waar je nu staat: wie je fans zijn, welke content goed loopt, hoe je profiel overkomt en waar nieuwe abonnees vandaan komen. Op basis daarvan maken we een marketingstrategie met concrete doelen per maand.</p><p>Die strategie is geen document dat in een la verdwijnt. We testen aanbiedingen, campagnes en profielteksten, meten wat werkt en schrappen wat niet werkt. Jij ziet precies welke keuzes we maken en waarom.</p>
+   <h3>Dit doen we onder meer</h3>
+   <ul><li>Analyse van je huidige account en doelgroep</li><li>Groeiplan met maanddoelen</li><li>Campagnes, promoties en samenwerkingen</li><li>Maandelijkse evaluatie en bijsturing</li></ul>
+  </div>
+ </div>
+</section><section class="section section--deep" id="chatting" aria-labelledby="chatting-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="chatting-title">Fan chatting & engagement</h2></div>
+  <div class="split__body prose">
+   <p>Fans blijven als ze zich gehoord voelen. Onze F2F-chatters zorgen dat berichten snel en persoonlijk beantwoord worden, ook 's nachts en in het weekend. Voordat ze voor je aan de slag gaan, leggen we samen met jou vast hoe je praat, waar je grenzen liggen en wat je nooit wilt.</p><p>Het team werkt in ploegen, met vaste aanspreekpunten en een duidelijke overdracht. Kwaliteit gaat boven snelheid: we sturen op respectvolle gesprekken die passen bij jouw merk, niet op agressief verkopen. Jij kunt altijd meelezen en bijsturen.</p>
+   <h3>Dit doen we onder meer</h3>
+   <ul><li>24/7 bezetting in ploegen</li><li>Tone-of-voice document en grenzenlijst</li><li>Nederlands- en Engelstalige chatters</li><li>Kwaliteitscontrole en terugkoppeling</li></ul>
+  </div>
+ </div>
+</section><section class="section" id="planning" aria-labelledby="planning-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="planning-title">Contentplanning & scheduling</h2></div>
+  <div class="split__body prose">
+   <p>Veel creators lopen vast op de vraag wat ze vandaag moeten posten. Wij nemen dat over met een contentkalender die vooruit kijkt: thema's, shoots en releases worden weken van tevoren gepland, afgestemd op je eigen agenda.</p><p>Jij levert content aan op een moment dat jou uitkomt; wij plannen het in op de tijden waarop jouw fans het meest actief zijn. Niets gaat online zonder dat jij het hebt goedgekeurd.</p>
+   <h3>Dit doen we onder meer</h3>
+   <ul><li>Maand- en weekplanning</li><li>Shootlijsten en briefings</li><li>Inplannen op de beste tijden</li><li>Goedkeuring door jou voor publicatie</li></ul>
+  </div>
+ </div>
+</section><section class="section section--deep" id="social" aria-labelledby="social-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="social-title">Social media promotie</h2></div>
+  <div class="split__body prose">
+   <p>Nieuwe fans vinden je zelden op F2F.com zelf. Ze ontdekken je via Instagram, TikTok, X of Reddit. Elk platform heeft eigen regels en een eigen manier van communiceren, en daar stemmen we de promotie op af.</p><p>We bouwen een promotieplan per kanaal, maken of bewerken passende content en houden ons aan de richtlijnen van elk platform, zodat je accounts niet onnodig risico lopen. Bestaande accounts optimaliseren we; waar nodig zetten we nieuwe op.</p>
+   <h3>Dit doen we onder meer</h3>
+   <ul><li>Instagram en TikTok: korte video en stories</li><li>X: dagelijkse aanwezigheid en gesprekken</li><li>Reddit: relevante communities, volgens de regels</li><li>Profiel- en biolink-optimalisatie</li></ul>
+  </div>
+ </div>
+</section><section class="section" id="branding" aria-labelledby="branding-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="branding-title">Branding & positionering</h2></div>
+  <div class="split__body prose">
+   <p>Een sterk merk maakt je herkenbaar tussen duizenden andere creators. We helpen je bepalen waar je voor staat, voor wie je het doet en hoe je dat laat zien.</p><p>Dat vertalen we naar praktische keuzes: je naam en handle, profielteksten, kleuren en stijl van je beelden, en de toon waarin jij en je chatters schrijven. Zo voelt alles wat een fan van je ziet als één geheel.</p>
+   <h3>Dit doen we onder meer</h3>
+   <ul><li>Merkverhaal en positionering</li><li>Naam, handle en profielteksten</li><li>Visuele richtlijnen voor content</li><li>Tone of voice voor alle kanalen</li></ul>
+  </div>
+ </div>
+</section><section class="section section--deep" id="bescherming" aria-labelledby="bescherming-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="bescherming-title">Privacy & DMCA-bescherming</h2></div>
+  <div class="split__body prose">
+   <p>Gelekte content is een van de grootste zorgen van creators. We controleren regelmatig of jouw content zonder toestemming online staat en dienen DMCA-verwijderverzoeken in bij websites, hostingpartijen en zoekmachines. Volledige verwijdering kan niemand garanderen, maar we maken het ongeautoriseerde verspreiders wel zo lastig mogelijk.</p><p>Daarnaast helpen we je privacy te bewaken: geen herleidbare details in je content, veilige omgang met wachtwoorden en toegang, en advies over het scheiden van je privé- en creatorleven.</p>
+   <h3>Dit doen we onder meer</h3>
+   <ul><li>Periodieke controle op lekken</li><li>DMCA-verwijderverzoeken</li><li>Advies over anonimiteit en geolocatie</li><li>Veilige toegang met tweestapsverificatie</li></ul>
+  </div>
+ </div>
+</section><section class="section" id="analytics" aria-labelledby="analytics-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="analytics-title">Analytics & prijsstrategie</h2></div>
+  <div class="split__body prose">
+   <p>We kijken elke week naar de cijfers: nieuwe en vertrekkende abonnees, berichten, aankopen en de prestaties van je promotie. Die inzichten bespreken we met je in een helder maandoverzicht, zonder vakjargon.</p><p>Op basis daarvan adviseren we over je abonnementsprijs, bundels, kortingsacties en de prijs van betaalde berichten. Het doel is een prijsstrategie die eerlijk voelt voor je fans en past bij de waarde van je content.</p>
+   <h3>Dit doen we onder meer</h3>
+   <ul><li>Wekelijkse analyse van je account</li><li>Helder maandrapport</li><li>Advies over abonnementsprijs en bundels</li><li>Testen van acties en prijzen</li></ul>
+  </div>
+ </div>
+</section>
+<section class="section" aria-labelledby="nd-title">
+ <div class="wrap split">
+  <div class="split__label"><h2 id="nd-title">Wat we niet doen</h2></div>
+  <div class="split__body prose">
+   <ul><li>We garanderen geen inkomsten of aantallen abonnees. Niemand kan dat eerlijk beloven.</li><li>We kopen geen nepvolgers of nepfans en gebruiken geen methodes die je accounts in gevaar brengen.</li><li>We publiceren niets zonder jouw goedkeuring en vragen nooit om content buiten je grenzen.</li><li>We werken niet met personen onder de 18 jaar. Leeftijd en identiteit controleren we voordat we starten.</li></ul>
+   <p>Benieuwd hoe een samenwerking eruitziet? Lees onze <a href="/maison-management-next/werkwijze/">werkwijze in zes stappen</a>, bekijk de <a href="/maison-management-next/veelgestelde-vragen/">veelgestelde vragen</a> of <a href="/maison-management-next/aanmelden/">meld je direct aan</a>.</p>
+  </div>
+ </div>
+</section>23:["$","div",null,{"className":"page-body","dangerouslySetInnerHTML":{"__html":"$29"}}]
+24:["$","$L2a","/diensten/",{"locale":"nl"}]
+28:null
+9:C
+1e:0
+7:"$undefined"
+1d:"$undefined"
+16:"$undefined"

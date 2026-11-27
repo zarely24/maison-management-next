@@ -1,0 +1,135 @@
+4:"$Sreact.fragment"
+5:"/maison-management-next/_next/static/chunks/1ua2kfq9s-me6.js"
+6:I[39756,["$5"],"default"]
+7:I[37457,["$5"],"default"]
+c:"/maison-management-next/_next/static/chunks/3ry0o1jm-nu3i.js"
+d:"/maison-management-next/_next/static/chunks/2kce-0p_5hqjo.js"
+e:I[20032,["$c","$d"],"default"]
+f:I[2971,["$c","$d"],"default"]
+18:"ViewportBoundary"
+19:I[97367,["$5"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$5"],"$1a"]
+1c:"$Sreact.suspense"
+1d:I[27201,["$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[[["$","$Le",null,{}],["$","$Lf",null,{"copy":{"locale":"en","otherLocale":{"code":"nl","label":"NL","href":"/"},"skip":"Skip to content","nav":[{"label":"Services","href":"/en/services/"},{"label":"How it works","href":"/en/how-it-works/"},{"label":"About","href":"/en/about/"},{"label":"FAQ","href":"/en/faq/"},{"label":"Blog","href":"/en/blog/"}],"apply":"Apply","menu":"Menu","theme":{"light":"Light theme","dark":"Dark theme"},"hero":{"title":"F2F agency for creators who want more","lead":"You make the work.","phrases":["We handle the marketing.","We chat 24/7, in your voice.","We plan your content.","We protect your work."],"body":"Maison Management is an F2F agency based in the Netherlands. We take marketing, chatting, planning and protection of your account off your hands. You stay in charge, and your accounts stay yours.","primary":"Apply now","secondary":"Explore our services","facts":["Creators aged 18+ only","Beginners welcome","Netherlands & Belgium"],"week":{"title":"This week","rows":[["Mon","Photo set","Approved"],["Wed","Story series","Scheduled"],["Fri","Q&A","Draft"],["Sun","Monthly report","Ready"]]},"messages":{"title":"Messages","body":"Your voice, within your boundaries"},"report":{"title":"Monthly report","rows":["New fans","Messages","Next step"]}},"compare":{"title":"Doing it all yourself, or a team behind you","lead":"You can do everything yourself, hire separate freelancers or work with an agency. This is the difference in practice.","solo":{"title":"On your own or with loose help","sub":"Lots of work, little overview","items":["You answer every message","You work out what works","You chase leaked content","You manage everyone"]},"us":{"title":"Maison Management","sub":"One team, one point of contact","items":["A dedicated manager who knows your account","Chatters within boundaries you approve","A monthly report with clear numbers","Your accounts and content stay yours"]}},"services":{"title":"Everything your account needs","lead":"Seven services under one roof. Take all of them, or only what you need right now.","items":[{"title":"Account growth & marketing strategy","body":"A growth plan that fits your brand, your audience and the pace you want. We adjust it every month based on what the numbers show."},{"title":"Fan chatting & engagement","body":"A 24/7 chat team that writes in your voice, within boundaries you set and approve yourself, and makes fans feel seen."},{"title":"Content planning & scheduling","body":"A calm, predictable calendar. You know what to make and when; we make sure it goes live at the right moment."},{"title":"Social media promotion","body":"Visibility on Instagram, TikTok, X and Reddit, with content that respects the rules and culture of each platform."},{"title":"Branding & positioning","body":"A recognisable brand: one story, one visual language and one voice, from profile picture to welcome message."},{"title":"Privacy & DMCA leak protection","body":"Protecting your content and your identity: we search for leaked content and file takedown requests."},{"title":"Analytics & pricing strategy","body":"Decisions based on data: what works, what doesn't, and which prices suit your audience."}]},"process":{"title":"How we work","lead":"Six steps, from the first conversation to the monthly report. You always know where you stand.","steps":[{"title":"Introduction","body":"A no-obligation conversation on WhatsApp, Telegram or video call. We get to know your goals, your boundaries and your schedule."},{"title":"Audit","body":"We review your account, your pricing and your socials, and show you where we see opportunities."},{"title":"Proposal & agreement","body":"A clear proposal in writing: services, commission, term and notice period. No small print."},{"title":"Onboarding","body":"We document your brand, your voice and your boundaries, and set up secure access."},{"title":"Execution","body":"Daily chatting, weekly planning and continuous promotion. You create, we handle the rest."},{"title":"Reporting & adjusting","body":"A clear overview every month, and a conversation about what we do next."}],"more":"The full process"},"team":{"title":"Remote, and still close","lead":"We work with creators across the Netherlands and Belgium, from Groningen to Ghent. Everything happens remotely, discreetly and in the language you prefer.","points":[{"title":"One point of contact","body":"A manager who knows your account and whom you can message directly, with no call centre or changing faces."},{"title":"Dutch or English","body":"Conversations, reports and agreements in the language you are comfortable with."}]},"guarantees":{"title":"In writing","lead":"Trust should be something you can check. So we don't promise amounts; we put in writing what you can expect from us.","items":[{"title":"Your accounts stay yours","body":"You remain the owner of your F2F account and your content. We use two-factor authentication, and you can revoke our access at any time.","question":"Do I have to share my password?"},{"title":"You approve","body":"Nothing goes live without your approval. Chatters work to a voice and a boundaries list you approve yourself, and you can always read along.","question":"Who answers my fans' messages?"},{"title":"You can stay anonymous","body":"Work under a stage name, without your face and without identifying details. We plan content that fits that choice.","question":"Can I stay anonymous?"},{"title":"Clear costs, no guarantees","body":"You pay a fixed percentage of your net earnings: [COMMISSION_PERCENTAGE]. We don't guarantee earnings; we do guarantee honest monthly reports.","question":"What does F2F management cost?"}],"kvk":"Maison Management is registered with the Dutch Chamber of Commerce (KvK) under number [KVK-NUMMER]."},"blog":{"title":"From the blog","all":"All articles","read":"Read the article","posts":[{"tag":"Working together","minutes":"5 min read","title":"What does an F2F agency actually do?","body":"An agency takes over the business work around your account. What that means in practice, what stays yours, and when it makes sense."},{"tag":"Privacy","minutes":"6 min read","title":"Staying anonymous as a creator: how to do it","body":"Many creators don't want to be recognised. That takes no secrets, only habits. A practical list, from your name to the background of your photos."},{"tag":"Choosing","minutes":"5 min read","title":"Choosing an F2F agency: seven questions before you sign","body":"An agency gets access to your account, your fans and your earnings. Ask these seven questions before you say yes to anyone."}]},"faq":{"title":"Frequently asked questions about F2F management","items":[{"q":"What does an F2F agency actually do?","a":"An F2F agency takes over the business side of your account: marketing and promotion, answering messages, content planning, pricing strategy and leak protection. You focus on creating; we take care of the rest."},{"q":"Who is Maison Management for?","a":"For creators aged 18 and over who want to work more professionally, whether you are just starting or already have an audience. We mainly work with creators in the Netherlands and Belgium, in Dutch and English."},{"q":"Do I need a large following to apply?","a":"No. We look at where you are now and where you want to go. Creators who haven't started yet can apply too."}],"all":"All frequently asked questions"},"cta":{"title":"A conversation costs you nothing.","body":"Tell us where you are and where you want to go. We reply personally, with no obligation. For creators aged 18 and over only.","primary":"Apply now","whatsapp":"Message us on WhatsApp"},"footer":{"tagline":"Independent F2F management for creators aged 18 and over in the Netherlands and Belgium.","navTitle":"Navigation","rights":"All rights reserved."},"cookies":{"title":"Only what's needed","body":"We only use what the site needs to work. With your consent we also count visits anonymously. No advertising.","accept":"Accept","decline":"Decline"}},"altHref":"/aanmelden/"}],"$L10","$L11","$L12","$L13"],["$L14","$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$a"}}]]
+3:[["children",{"s":{"n":"slug","t":"c","k":"apply","s":[]},"h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+2:[["children",{"s":"en","h":48,"c":"$Q3"}]]
+1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f7f4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0a0f14","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Apply as a Creator | Maison Management"}],["$","meta","1",{"name":"description","content":"Apply to Maison Management, a Dutch F2F agency. Fill in the short form or message us on WhatsApp or Telegram."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"http://localhost:3000/en/apply/"}],["$","link","4",{"rel":"alternate","hrefLang":"nl","href":"http://localhost:3000/aanmelden/"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"http://localhost:3000/aanmelden/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"http://localhost:3000/en/apply/"}],["$","meta","7",{"property":"og:title","content":"Apply as a Creator | Maison Management"}],["$","meta","8",{"property":"og:description","content":"Apply to Maison Management, a Dutch F2F agency. Fill in the short form or message us on WhatsApp or Telegram."}],["$","meta","9",{"property":"og:url","content":"http://localhost:3000/en/apply/"}],["$","meta","10",{"property":"og:site_name","content":"Maison Management"}],["$","meta","11",{"name":"twitter:card","content":"summary"}],["$","meta","12",{"name":"twitter:title","content":"Apply as a Creator | Maison Management"}],["$","meta","13",{"name":"twitter:description","content":"Apply to Maison Management, a Dutch F2F agency. Fill in the short form or message us on WhatsApp or Telegram."}],["$","link","14",{"rel":"icon","href":"/maison-management-next/favicon.svg"}],["$","$L1d","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$a"}},"a":"$@1f","u":"$@20","b":"0HaeqKUBsvOBil5GCBQC-"}
+21:I[22016,["$c","$d"],""]
+24:I[40244,["$c","$d"],"default"]
+25:I[97367,["$5"],"OutletBoundary"]
+22:T19b1,<section class="section" id="formulier" aria-labelledby="form-title">
+ <div class="wrap apply-grid">
+  <div class="apply-grid__form">
+   <h2 id="form-title">Application form</h2>
+   <p class="form-lede">A few minutes of your time. Then we take it from there.</p>
+   <form class="form" id="apply-form" action="[FORM_ENDPOINT]" method="post" accept-charset="utf-8" aria-describedby="form-intro">
+ <p id="form-intro" class="muted">Fields marked * are required.</p>
+ <input type="hidden" name="language" value="en">
+ <div class="hp" aria-hidden="true">
+  <label for="f-website">Leave this field empty</label>
+  <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off">
+ </div>
+ <div class="field-row">
+  <div class="field">
+   <label for="f-name">Name *</label>
+   <input type="text" id="f-name" name="name" autocomplete="name" required data-error="err-name">
+   <p class="error" id="err-name" aria-live="polite"></p>
+  </div>
+  <div class="field">
+   <label for="f-handle">Stage name or handle *</label>
+   <input type="text" id="f-handle" name="handle" autocomplete="nickname" required data-error="err-handle">
+   <p class="error" id="err-handle" aria-live="polite"></p>
+  </div>
+ </div>
+ <div class="field">
+  <label for="f-links">Links to your platforms</label>
+  <p class="hint" id="hint-links">For example your F2F, Instagram, TikTok, X or Reddit profile. One link per line.</p>
+  <textarea id="f-links" name="platform_links" rows="3" aria-describedby="hint-links"></textarea>
+ </div>
+ <div class="field-row">
+  <div class="field">
+   <label for="f-subs">Current paying subscribers *</label>
+   <select id="f-subs" name="monthly_subscribers" required data-error="err-subs"><option value="">Choose a range</option><option value="none">No account yet</option><option value="0-100">0–100</option><option value="100-500">100–500</option><option value="500-1000">500–1,000</option><option value="1000-5000">1,000–5,000</option><option value="5000+">5,000+</option></select>
+   <p class="error" id="err-subs" aria-live="polite"></p>
+  </div>
+  <div class="field">
+   <label for="f-country">Country *</label>
+   <select id="f-country" name="country" autocomplete="country" required data-error="err-country"><option value="">Choose a country</option><option value="NL">Netherlands</option><option value="BE">Belgium</option><option value="EU">Other EU country</option><option value="other">Country outside the EU</option></select>
+   <p class="error" id="err-country" aria-live="polite"></p>
+  </div>
+ </div>
+ <div class="field">
+  <label for="f-email">Email address *</label>
+  <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" required data-error="err-email">
+  <p class="error" id="err-email" aria-live="polite"></p>
+ </div>
+ <fieldset class="field" data-group="contact_pref" aria-describedby="err-contact_pref">
+  <legend>How should we contact you? *</legend>
+  <div class="choices">
+   <label class="choice"><input type="radio" name="contact_pref" value="whatsapp" required><span>WhatsApp</span></label>
+   <label class="choice"><input type="radio" name="contact_pref" value="telegram"><span>Telegram</span></label>
+   <label class="choice"><input type="radio" name="contact_pref" value="email"><span>Email</span></label>
+  </div>
+  <p class="error" id="err-contact_pref" aria-live="polite"></p>
+ </fieldset>
+ <div class="field">
+  <div class="check">
+   <input type="checkbox" id="f-age" name="age_confirm" value="yes" required data-error="err-age">
+   <label for="f-age">I confirm that I am 18 years of age or older. *</label>
+  </div>
+  <p class="error" id="err-age" aria-live="polite"></p>
+ </div>
+ <div class="field">
+  <div class="check">
+   <input type="checkbox" id="f-consent" name="privacy_consent" value="yes" required data-error="err-consent">
+   <label for="f-consent">I consent to Maison Management using my data to contact me about my application, as described in the <a href="/maison-management-next/en/privacy/">privacy policy</a> (GDPR). *</label>
+  </div>
+  <p class="error" id="err-consent" aria-live="polite"></p>
+ </div>
+ <ul class="form-assure">
+  <li>No obligation: applying commits you to nothing.</li>
+  <li>We never ask for your password at this stage.</li>
+  <li>We only use your details to contact you.</li>
+ </ul>
+ <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+ <div class="form-submit"><button class="btn btn--primary" type="submit">Send application</button></div>
+</form>
+  </div>
+  <aside class="apply-grid__side" aria-label="Other ways to get in touch"><div class="side-card">
+ <h2>What happens next?</h2>
+ <ol class="next-steps">
+  <li>We read your application personally.</li>
+  <li>Within a few working days we contact you through your preferred channel.</li>
+  <li>We get to know each other in a no-obligation conversation.</li>
+ </ol>
+ <p>Read <a href="/maison-management-next/en/how-it-works/">how it works</a> or the <a href="/maison-management-next/en/faq/">frequently asked questions</a> beforehand.</p>
+</div><div class="side-card side-card--quiet">
+ <h2>Prefer to message us?</h2>
+ <p>Send us a message on WhatsApp or Telegram. You'll get a personal reply from our team.</p>
+ <a class="btn btn--ghost" href="https://wa.me/[WHATSAPP_NUMBER]?text=Hi%20Maison%20Management%2C%20I%27m%20a%20creator%20and%20I%27d%20like%20to%20know%20more%20about%20your%20management." rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.77 4.9-1.28A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43l-.76-1.83c-.2-.48-.4-.41-.56-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.87 2.06 4.8 4.8 0 0 0 1 2.56 11 11 0 0 0 4.22 3.73c1.57.68 2.19.74 2.98.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>Message us on WhatsApp</a>
+ <a class="btn btn--ghost" href="https://t.me/[TELEGRAM_HANDLE]" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 3.2 2.9 10.4c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.6.2 1.8-.8l3.3-15.4c.3-1.3-.5-1.9-1.4-1.5ZM8.9 13.1l9.6-6.1c.5-.3.9-.1.5.2l-8.2 7.4-.3 3.4-1.6-4.9Z"/></svg>Message us on Telegram</a>
+</div></aside>
+ </div>
+</section>10:["$","main",null,{"id":"main","tabIndex":-1,"className":"outline-none","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n \"@context\": \"https://schema.org\",\n \"@type\": \"BreadcrumbList\",\n \"itemListElement\": [\n  {\n   \"@type\": \"ListItem\",\n   \"position\": 1,\n   \"name\": \"Home\",\n   \"item\": \"https://[DOMAIN]/en/\"\n  },\n  {\n   \"@type\": \"ListItem\",\n   \"position\": 2,\n   \"name\": \"Apply\",\n   \"item\": \"https://[DOMAIN]/en/apply/\"\n  }\n ]\n}"}}]],["$","section",null,{"className":"page-hero relative isolate overflow-hidden pt-[72px]","children":[["$","div",null,{"aria-hidden":true,"className":"absolute inset-0 -z-10 bg-[radial-gradient(55%_70%_at_88%_10%,var(--accent-soft)_0%,transparent_70%)]"}],["$","div",null,{"className":"mx-auto w-full max-w-[1320px] px-5 sm:px-8 grid items-center gap-10 pb-[clamp(3rem,2rem+4vw,6rem)] pt-[clamp(2.5rem,1.5rem+4vw,5.5rem)] ","children":[["$","div",null,{"className":"max-w-[760px]","children":[["$","nav",null,{"aria-label":"Breadcrumb","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted","children":[["$","li","0",{"className":"flex items-center gap-2","children":[false,["$","$L21",null,{"href":"/en/","className":"hover:text-foreground","children":"Home"}]]}],["$","li","1",{"className":"flex items-center gap-2","aria-current":"page","children":[["$","span",null,{"aria-hidden":true,"className":"text-border-strong","children":"/"}],["$","span",null,{"className":"text-foreground-soft","children":"Apply"}]]}]]}]}],null,["$","h1",null,{"className":"mt-8 text-[clamp(2.5rem,1.5rem+4vw,4.6rem)]","dangerouslySetInnerHTML":{"__html":"Apply to Maison Management"}}],["$","p",null,{"className":"mt-6 max-w-[60ch] text-[clamp(1.05rem,0.98rem+0.3vw,1.2rem)] text-foreground-soft","dangerouslySetInnerHTML":{"__html":"Tell us briefly who you are and where you stand. We'll get in touch personally, with no obligation. You can only apply if you are 18 or older."}}]]}],null]}]]}],["$","div",null,{"className":"page-body","dangerouslySetInnerHTML":{"__html":"$22"}}],"$L23"]}]
+11:["$","footer",null,{"className":"border-t border-border pb-28 sm:pb-10","children":[["$","div",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 grid gap-10 py-14 md:grid-cols-[1.4fr_1fr]","children":[["$","div",null,{"children":[["$","span",null,{"className":"inline-flex items-baseline gap-[0.15em] text-[1.2rem] leading-none ","children":[["$","span",null,{"className":"font-serif font-semibold tracking-[-0.02em]","children":"Maison"}],["$","span",null,{"className":"font-sans font-medium text-muted","children":"Management"}]]}],["$","p",null,{"className":"mt-4 max-w-[40ch] text-sm text-muted","children":"Independent F2F management for creators aged 18 and over in the Netherlands and Belgium."}]]}],["$","nav",null,{"aria-labelledby":"footer-nav","children":[["$","h2",null,{"id":"footer-nav","className":"font-sans text-sm font-semibold uppercase tracking-[0.14em] text-muted","children":"Navigation"}],["$","ul",null,{"className":"mt-4 grid grid-cols-2 gap-2 text-sm","children":[[["$","li","/en/services/",{"children":["$","$L21",null,{"href":"/en/services/","className":"text-foreground-soft hover:text-foreground","children":"Services"}]}],["$","li","/en/how-it-works/",{"children":["$","$L21",null,{"href":"/en/how-it-works/","className":"text-foreground-soft hover:text-foreground","children":"How it works"}]}],["$","li","/en/about/",{"children":["$","$L21",null,{"href":"/en/about/","className":"text-foreground-soft hover:text-foreground","children":"About"}]}],["$","li","/en/faq/",{"children":["$","$L21",null,{"href":"/en/faq/","className":"text-foreground-soft hover:text-foreground","children":"FAQ"}]}],["$","li","/en/blog/",{"children":["$","$L21",null,{"href":"/en/blog/","className":"text-foreground-soft hover:text-foreground","children":"Blog"}]}]],["$","li",null,{"children":["$","$L21",null,{"href":"/en/apply/","className":"text-foreground-soft hover:text-foreground","children":"Apply"}]}],["$","li",null,{"children":["$","$L21",null,{"href":"/en/privacy/","className":"text-foreground-soft hover:text-foreground","children":"Privacy policy"}]}],["$","li",null,{"children":["$","$L21",null,{"href":"/en/cookies/","className":"text-foreground-soft hover:text-foreground","children":"Cookie policy"}]}]]}]]}]]}],["$","p",null,{"className":"mx-auto max-w-[1320px] px-5 sm:px-8 text-xs text-muted","children":["© 2026 Maison Management. ","All rights reserved."]}]]}]
+12:["$","div",null,{"className":"fixed inset-x-3 bottom-3 z-40 grid grid-cols-2 gap-2 rounded-full border border-glass-border bg-glass p-1.5 backdrop-blur-xl sm:hidden","children":[["$","$L21",null,{"href":"/en/apply/","className":"rounded-full bg-primary py-3 text-center text-sm font-medium text-on-primary","children":"Apply"}],["$","a",null,{"href":"https://wa.me/[WHATSAPP_NUMBER]?text=Hi%20Maison%20Management%2C%20I'm%20a%20creator%20and%20I'd%20like%20to%20know%20more%20about%20your%20management.","className":"rounded-full py-3 text-center text-sm font-medium","children":"WhatsApp"}]]}]
+13:["$","$L24",null,{"copy":"$b:0:1:d:r:props:children:0:1:props:copy"}]
+14:["$","script","script-0",{"src":"/maison-management-next/_next/static/chunks/3ry0o1jm-nu3i.js","async":true}]
+15:["$","script","script-1",{"src":"/maison-management-next/_next/static/chunks/2kce-0p_5hqjo.js","async":true}]
+16:["$","$L25",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+20:true
+27:I[4089,["$c","$d"],"default"]
+a:300
+23:["$","$L27","/en/apply/",{"locale":"en"}]
+26:null
+a:C
+1f:0
+8:"$undefined"
+1e:"$undefined"
+17:"$undefined"
